@@ -24,7 +24,7 @@
 <path d="M416.0 155.5 C468.5 155.5 468.5 252.5 521.0 252.5" fill="none" stroke="#b5563f" stroke-width="1.6" stroke-opacity="0.75" stroke-linecap="round"/>
 <text x="534.0" y="234.5" fill="#3f3a36" font-size="14" font-weight="700">翻转</text>
 <text x="534.0" y="257.5" fill="#3f3a36" font-size="12" font-weight="500">看轴 + 手性</text>
-<text x="534.0" y="280.5" fill="#3f3a36" font-size="12" font-weight="500">镜像换手：顺 ↔ 逆 互换</text>
+<text x="534.0" y="280.5" fill="#3f3a36" font-size="12" font-weight="500">镜像换手：顺/逆 互换</text>
 <path d="M220.0 788.5 C240.0 788.5 240.0 446.5 260.0 446.5" fill="none" stroke="#b5563f" stroke-width="2.2" stroke-opacity="0.90" stroke-linecap="round"/>
 <rect x="260.0" y="406.0" width="177.1" height="81.0" rx="8" fill="#dfeef5"/>
 <rect x="260.0" y="406.0" width="177.1" height="81.0" rx="8" fill="none" stroke="#2f6f8f" stroke-width="1.1" stroke-opacity="0.55"/>
@@ -60,7 +60,7 @@
 <text x="534.0" y="793.5" fill="#3f3a36" font-size="14" font-weight="700">曲直</text>
 <text x="534.0" y="816.5" fill="#3f3a36" font-size="12" font-weight="500">全直 / 全曲 / 曲直混合</text>
 <path d="M416.0 751.5 C468.5 751.5 468.5 874.0 521.0 874.0" fill="none" stroke="#7a5ea8" stroke-width="1.6" stroke-opacity="0.75" stroke-linecap="round"/>
-<text x="534.0" y="867.5" fill="#3f3a36" font-size="14" font-weight="700">⚠ 属性没规律</text>
+<text x="534.0" y="867.5" fill="#3f3a36" font-size="14" font-weight="700">属性没规律</text>
 <text x="534.0" y="890.5" fill="#3f3a36" font-size="12" font-weight="500">↓ 兜底转数量关系（看 ④）</text>
 <path d="M220.0 788.5 C240.0 788.5 240.0 1142.0 260.0 1142.0" fill="none" stroke="#b5563f" stroke-width="2.2" stroke-opacity="0.90" stroke-linecap="round"/>
 <rect x="260.0" y="1101.5" width="221.0" height="81.0" rx="8" fill="#e2f0e6"/>
