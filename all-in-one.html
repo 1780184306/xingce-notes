@@ -3938,7 +3938,7 @@
     <li><a href=&quot;#sec15&quot;>间隔增长率（隔年）</a></li>
     <li><a href=&quot;#sec16&quot;>混合增长率（整体）</a></li>
     <li><a href=&quot;#sec17&quot;>增长量速算：假设法与百化分</a></li>
-    <li><a href=&quot;#sec18&quot;>A÷B 速算：特殊数字与凑千法</a></li>
+    <li><a href=&quot;#sec18&quot;>A÷B 速算：特殊数字、同比例缩放与凑千法</a></li>
   </ol>
   <div class=&quot;progress-wrap&quot;>
     <div class=&quot;progress-label&quot;>
@@ -7036,7 +7036,7 @@
 
 <!-- ===== Section 18: A÷B 速算：特殊数字与凑千法 ===== -->
 <section id=&quot;sec18&quot;>
-  <h2 class=&quot;section-title&quot;><span class=&quot;num&quot;>18</span>A÷B 速算：特殊数字与凑千法</h2>
+  <h2 class=&quot;section-title&quot;><span class=&quot;num&quot;>18</span>A÷B 速算：特殊数字、同比例缩放与凑千法</h2>
 
   <p>这类方法利用 <strong>125、250、500、750、875</strong> 等特殊分母，把除法改成乘法或加法。先把图片中省略的数量级补回来，再谈速算。</p>
 
@@ -7080,7 +7080,44 @@
 
   <p>例如 222÷111，精确值是 2；速算为 (2220−222)÷1000 = <strong>1.998≈2</strong>。注意 A÷900 这个近似式约有 <strong>1% 偏低误差</strong>，选项接近时不要用。</p>
 
-  <h3>三、凑千法：分子分母按同一比例一起补</h3>
+  <h3>三、同比例缩放：把分母凑成任意好算的数</h3>
+
+  <p>分子分母同乘一个数，分数值不变。所以给两边加上<strong>同一个比例</strong>的“量”，分母就变成好算的数，而值基本不动。注意是“同一个比例”，不是“同一个数”：</p>
+
+  <div class=&quot;formula-box&quot;>
+    <span class=&quot;formula-label&quot;>同比例缩放</span>
+    <p>A÷B = [A×(1+k)]÷[B×(1+k)] = (A+A·k)÷(B+B·k)</p>
+    <div class=&quot;formula&quot;>分母差 d 时：<span class=&quot;highlight&quot;>分子加 A×d÷B</span></div>
+  </div>
+
+  <p>关键一句：<strong>分子加多少 = 分子 ×（分母加多少 ÷ 原分母）</strong>。比例的分母用<strong>原分母</strong>，不是凑整后的分母。</p>
+
+  <div class=&quot;table-wrap&quot;>
+    <table>
+      <thead><tr><th>原式</th><th>凑整动作</th><th>分子跟着变</th><th>结果</th><th>精确值</th></tr></thead>
+      <tbody>
+        <tr><td>785÷975</td><td>975+25=1000</td><td>785×25÷975≈20</td><td>805÷1000=0.805</td><td>0.8051</td></tr>
+        <tr><td>567÷787</td><td>787+13=800</td><td>567×13÷787≈9.4，取10</td><td>577÷800≈0.721</td><td>0.7205</td></tr>
+        <tr><td>288÷343</td><td>343−10=333</td><td>288×10÷343≈8.4，取8</td><td>280÷333=280×3÷1000=0.84</td><td>0.8397</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class=&quot;example-card&quot;>
+    <h4>例：785÷975</h4>
+    <p>分母差 25，占原分母的 1/39；分子也加自己的 1/39，即 785÷39≈20。</p>
+    <p>(785+20)÷(975+25) = 805÷1000 = <strong>0.805</strong>。等价于两边同乘 40/39。</p>
+  </div>
+
+  <div class=&quot;callout danger&quot;>
+    <span class=&quot;callout-title&quot;>四个易错点</span>
+    <p>1. <strong>两边加同一个数</strong>是错的：785÷975 不等于 805÷995，比值会变。</p>
+    <p>2. <strong>方向要一致</strong>：分母加，分子必须加；分母减，分子必须减。</p>
+    <p>3. <strong>比例基数用原分母</strong>，不是凑整后的分母。</p>
+    <p>4. <strong>缩放幅度别太大</strong>：d÷B 超过 5% 误差会放大，一般控制在 2%～3% 以内最稳。</p>
+  </div>
+
+  <h3>四、凑千法：同比例缩放的特例</h3>
 
   <p>如果分母 B 加上自己的 <strong>1/n</strong> 后约等于 1000，就可以让分子也加上自己的 1/n。第一步是等值变形，第二步把接近 1000 的分母近似成 1000：</p>
 
@@ -7112,7 +7149,7 @@
   <div class=&quot;callout warn&quot;>
     <span class=&quot;callout-title&quot;>考场使用边界</span>
     <p><strong>先看选项，再决定是否估算</strong>。分母正好是上述特殊数，或非常接近时，这类方法最快；分母离特殊数较远就不要硬凑。选项极近、估算后仍压线时，停止近似，改用截位直除或精算。</p>
-    <p>口诀：<strong>特殊分母化除为乘；凑千必须分子分母同比例；算完别忘补回数量级。</strong></p>
+    <p>口诀：<strong>特殊分母化除为乘；凑整要让分子分母同比例，加的是自己的 k 倍；算完别忘补回数量级。</strong></p>
   </div>
 </section>
 
