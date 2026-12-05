@@ -3938,6 +3938,7 @@
     <li><a href=&quot;#sec15&quot;>间隔增长率（隔年）</a></li>
     <li><a href=&quot;#sec16&quot;>混合增长率（整体）</a></li>
     <li><a href=&quot;#sec17&quot;>增长量速算：假设法与百化分</a></li>
+    <li><a href=&quot;#sec18&quot;>A÷B 速算：特殊数字与凑千法</a></li>
   </ol>
   <div class=&quot;progress-wrap&quot;>
     <div class=&quot;progress-label&quot;>
@@ -7033,6 +7034,88 @@
   </div>
 </section>
 
+<!-- ===== Section 18: A÷B 速算：特殊数字与凑千法 ===== -->
+<section id=&quot;sec18&quot;>
+  <h2 class=&quot;section-title&quot;><span class=&quot;num&quot;>18</span>A÷B 速算：特殊数字与凑千法</h2>
+
+  <p>这类方法利用 <strong>125、250、500、750、875</strong> 等特殊分母，把除法改成乘法或加法。先把图片中省略的数量级补回来，再谈速算。</p>
+
+  <div class=&quot;callout danger&quot;>
+    <span class=&quot;callout-title&quot;>图片速记不能照抄成精确等式</span>
+    <p>严格写法是 <strong>A÷125 = 8A÷1000</strong>，不是 A÷125 = 8A。图片省略了“÷1000、÷10000”和小数点位置；算完必须根据原式还原数量级。</p>
+  </div>
+
+  <h3>一、特殊数字：化除为乘</h3>
+
+  <div class=&quot;table-wrap&quot;>
+    <table>
+      <thead><tr><th>原式</th><th>正确速算式</th><th>性质</th></tr></thead>
+      <tbody>
+        <tr><td>A÷125</td><td>8A÷1000</td><td>精确</td></tr>
+        <tr><td>A÷250</td><td>4A÷1000</td><td>精确</td></tr>
+        <tr><td>A÷500</td><td>2A÷1000</td><td>精确</td></tr>
+        <tr><td>A÷143</td><td>≈ 7A÷1000</td><td>近似，143≈1000÷7</td></tr>
+        <tr><td>A÷167</td><td>≈ 6A÷1000</td><td>近似，167≈1000÷6</td></tr>
+        <tr><td>A÷333</td><td>≈ 3A÷1000</td><td>近似，333≈1000÷3</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class=&quot;example-card&quot;>
+    <h4>例：375÷125</h4>
+    <p>直接算得 3；用特殊数字也一样：8×375÷1000 = 3000÷1000 = <strong>3</strong>。</p>
+  </div>
+
+  <h3>二、化除为加减：9A、11A 再拆一步</h3>
+
+  <div class=&quot;formula-box&quot;>
+    <span class=&quot;formula-label&quot;>错位相减</span>
+    <div class=&quot;formula&quot;>A÷111 ≈ 9A÷1000 = <span class=&quot;highlight&quot;>(10A−A)÷1000</span></div>
+  </div>
+
+  <div class=&quot;formula-box&quot;>
+    <span class=&quot;formula-label&quot;>错位相加</span>
+    <div class=&quot;formula&quot;>A÷900 ≈ 11A÷10000 = <span class=&quot;highlight&quot;>(10A+A)÷10000</span></div>
+  </div>
+
+  <p>例如 222÷111，精确值是 2；速算为 (2220−222)÷1000 = <strong>1.998≈2</strong>。注意 A÷900 这个近似式约有 <strong>1% 偏低误差</strong>，选项接近时不要用。</p>
+
+  <h3>三、凑千法：分子分母按同一比例一起补</h3>
+
+  <p>如果分母 B 加上自己的 <strong>1/n</strong> 后约等于 1000，就可以让分子也加上自己的 1/n。第一步是等值变形，第二步把接近 1000 的分母近似成 1000：</p>
+
+  <div class=&quot;formula-box&quot;>
+    <span class=&quot;formula-label&quot;>凑千法通用式（B+B/n≈1000）</span>
+    <p>A÷B = (A+A/n)÷(B+B/n)</p>
+    <div class=&quot;formula&quot;>≈ <span class=&quot;highlight&quot;>(A+A/n)÷1000</span></div>
+  </div>
+
+  <div class=&quot;table-wrap&quot;>
+    <table>
+      <thead><tr><th>分母 B</th><th>补法</th><th>B+B/n</th><th>速算式</th></tr></thead>
+      <tbody>
+        <tr><td>666</td><td>加 1/2</td><td>999</td><td>≈(A+A/2)÷1000</td></tr>
+        <tr><td>750</td><td>加 1/3</td><td>1000</td><td>=(A+A/3)÷1000</td></tr>
+        <tr><td>833</td><td>加 1/5</td><td>999.6</td><td>≈(A+A/5)÷1000</td></tr>
+        <tr><td>857</td><td>加 1/6</td><td>约999.83</td><td>≈(A+A/6)÷1000</td></tr>
+        <tr><td>875</td><td>加 1/7</td><td>1000</td><td>=(A+A/7)÷1000</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class=&quot;example-card&quot;>
+    <h4>例：300÷750</h4>
+    <p>分子分母都加自己的 1/3：</p>
+    <p>300÷750 = (300+100)÷(750+250) = 400÷1000 = <strong>0.4</strong>。</p>
+  </div>
+
+  <div class=&quot;callout warn&quot;>
+    <span class=&quot;callout-title&quot;>考场使用边界</span>
+    <p><strong>先看选项，再决定是否估算</strong>。分母正好是上述特殊数，或非常接近时，这类方法最快；分母离特殊数较远就不要硬凑。选项极近、估算后仍压线时，停止近似，改用截位直除或精算。</p>
+    <p>口诀：<strong>特殊分母化除为乘；凑千必须分子分母同比例；算完别忘补回数量级。</strong></p>
+  </div>
+</section>
+
 </main>
 </div>
 
@@ -7042,7 +7125,7 @@
 <button class=&quot;to-top&quot; id=&quot;toTop&quot; aria-label=&quot;回到顶部&quot;>↑</button>
 
 <footer>
-  <div class=&quot;day-counter&quot;>增长量速算 · 假设法与百化分</div>
+  <div class=&quot;day-counter&quot;>A÷B 速算 · 特殊数字与凑千法</div>
   <p>行测备考 · 贵州省考/事业单位联考 · 目标210+<br>
   2026-12-05 更新 | 持续学习中</p>
 </footer>
