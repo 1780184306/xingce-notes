@@ -6948,21 +6948,34 @@
     <div class=&quot;formula&quot;>c = <span class=&quot;highlight&quot;>(A−z)r</span></div>
   </div>
 
-  <p>令 X = z−Δ。由 Δ=(A−Δ)r 可得：</p>
+  <p>不用急着套公式，先想清楚一件事：<strong>假设值偏了多少，计算值会跟着偏多少？</strong>先看假设值 z 大于真实值 Δ 的情况。</p>
 
   <div class=&quot;formula-box&quot;>
-    <p>c = (A−z)r = [A−Δ−(z−Δ)]r</p>
-    <div class=&quot;formula&quot;>c = <span class=&quot;highlight&quot;>Δ−Xr</span></div>
+    <span class=&quot;formula-label&quot;>第 1 步：假设增长量比真实值多 x</span>
+    <div class=&quot;formula&quot;>z = Δ + x</div>
+    <p>所以假设的基期量 A−z，比真实基期量 A−Δ <strong>少了 x</strong>。</p>
+  </div>
+
+  <div class=&quot;formula-box&quot;>
+    <span class=&quot;formula-label&quot;>第 2 步：基期少 x，反算出的增长量就少 xr</span>
+    <div class=&quot;formula&quot;>c = (A−z)r = (A−Δ−x)r = <span class=&quot;highlight&quot;>Δ−xr</span></div>
+    <p>这里用了真实关系 (A−Δ)r = Δ。也就是说，<strong>假设值与真实值差 x，计算值与真实值就差 xr</strong>。</p>
+  </div>
+
+  <div class=&quot;formula-box&quot;>
+    <span class=&quot;formula-label&quot;>第 3 步：把三个数放到数轴上（左小右大）</span>
+    <div class=&quot;formula&quot;>c —— xr —— Δ —— x —— z</div>
+    <p>真实值距计算值 xr，距假设值 x。因为 0&amp;lt;r&amp;lt;1，所以 xr&amp;lt;x，真实值<strong>更靠近计算值</strong>。</p>
+    <div class=&quot;formula&quot;>z−c = x+xr = <span class=&quot;highlight&quot;>x(1+r)</span></div>
   </div>
 
   <div class=&quot;callout success&quot;>
-    <span class=&quot;callout-title&quot;>由这个等式直接得到三条结论</span>
-    <p><strong>① 夹逼</strong>：真实增长量 Δ 位于假设值 z 与计算值 c 之间。</p>
-    <p><strong>② 远近</strong>：真实值距假设值为 |X|，距计算值为 |X|r。当 0&amp;lt;r&amp;lt;1 时，真实值<strong>更靠近计算值</strong>。</p>
-    <p><strong>③ 总距</strong>：|z−c| = |X|(1+r)，即“距假设值的一份 + 距计算值的 r 份”。</p>
+    <span class=&quot;callout-title&quot;>一句话记住</span>
+    <p><strong>两段距离是 x 和 xr，总距离就是 x+xr。</strong>所以真实值始终夹在假设值与计算值之间，并且更靠近计算值。</p>
+    <p>若 z&amp;lt;Δ，数轴方向反过来，距离关系不变。</p>
   </div>
 
-  <p>需要精确定位时，不必反复试假设值：从计算值 c 向假设值 z，取两端总距离的 <strong>r/(1+r)</strong>：</p>
+  <p>需要精确定位时，就把总距离 z−c 按 <strong>1∶r</strong> 拆开：靠假设值的一段是 1 份，靠计算值的一段是 r 份。从计算值 c 向假设值 z 取总距离的 <strong>r/(1+r)</strong>，就是真实值：</p>
 
   <div class=&quot;formula-box&quot;>
     <span class=&quot;formula-label&quot;>精确定位（两种等价写法）</span>
