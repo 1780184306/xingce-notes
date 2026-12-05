@@ -3525,6 +3525,23 @@
   .formula-box .formula .highlight {
     color: #ffd479;
   }
+  /* 上下结构的分数（避免用 ÷ 写成分式） */
+  .frac {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1.2;
+    margin: 0 0.18em;
+    text-align: center;
+  }
+  .frac > .num {
+    padding: 0 0.22em 0.06em;
+    border-bottom: 1.5px solid currentColor;
+  }
+  .frac > .den {
+    padding: 0.06em 0.22em 0;
+  }
   /* 深色底容器内的 strong 必须继承亮色，
      否则被全局 strong{color:var(--ink)} 覆盖成深墨蓝，
      深蓝底上几乎不可读（2026-09-08 修复） */
@@ -7070,12 +7087,12 @@
 
   <div class=&quot;formula-box&quot;>
     <span class=&quot;formula-label&quot;>错位相减</span>
-    <div class=&quot;formula&quot;>A÷111 ≈ 9A÷1000 = <span class=&quot;highlight&quot;>(10A−A)÷1000</span></div>
+    <div class=&quot;formula&quot;><span class=&quot;frac&quot;><span class=&quot;num&quot;>A</span><span class=&quot;den&quot;>111</span></span> ≈ <span class=&quot;frac&quot;><span class=&quot;num&quot;>9A</span><span class=&quot;den&quot;>1000</span></span> = <span class=&quot;highlight frac&quot;><span class=&quot;num&quot;>10A−A</span><span class=&quot;den&quot;>1000</span></span></div>
   </div>
 
   <div class=&quot;formula-box&quot;>
     <span class=&quot;formula-label&quot;>错位相加</span>
-    <div class=&quot;formula&quot;>A÷900 ≈ 11A÷10000 = <span class=&quot;highlight&quot;>(10A+A)÷10000</span></div>
+    <div class=&quot;formula&quot;><span class=&quot;frac&quot;><span class=&quot;num&quot;>A</span><span class=&quot;den&quot;>900</span></span> ≈ <span class=&quot;frac&quot;><span class=&quot;num&quot;>11A</span><span class=&quot;den&quot;>10000</span></span> = <span class=&quot;highlight frac&quot;><span class=&quot;num&quot;>10A+A</span><span class=&quot;den&quot;>10000</span></span></div>
   </div>
 
   <p>例如 222÷111，精确值是 2；速算为 (2220−222)÷1000 = <strong>1.998≈2</strong>。注意 A÷900 这个近似式约有 <strong>1% 偏低误差</strong>，选项接近时不要用。</p>
@@ -7086,8 +7103,8 @@
 
   <div class=&quot;formula-box&quot;>
     <span class=&quot;formula-label&quot;>同比例缩放</span>
-    <p>A÷B = [A×(1+k)]÷[B×(1+k)] = (A+A·k)÷(B+B·k)</p>
-    <div class=&quot;formula&quot;>分母差 d 时：<span class=&quot;highlight&quot;>分子加 A×d÷B</span></div>
+    <p><span class=&quot;frac&quot;><span class=&quot;num&quot;>A</span><span class=&quot;den&quot;>B</span></span> = <span class=&quot;frac&quot;><span class=&quot;num&quot;>A×(1+k)</span><span class=&quot;den&quot;>B×(1+k)</span></span> = <span class=&quot;frac&quot;><span class=&quot;num&quot;>A+A·k</span><span class=&quot;den&quot;>B+B·k</span></span></p>
+    <div class=&quot;formula&quot;>分母差 d 时：分子加 <span class=&quot;highlight frac&quot;><span class=&quot;num&quot;>A×d</span><span class=&quot;den&quot;>B</span></span></div>
   </div>
 
   <p>关键一句：<strong>分子加多少 = 分子 ×（分母加多少 ÷ 原分母）</strong>。比例的分母用<strong>原分母</strong>，不是凑整后的分母。</p>
@@ -7143,8 +7160,8 @@
 
   <div class=&quot;formula-box&quot;>
     <span class=&quot;formula-label&quot;>凑千法通用式（B+B/n≈1000）</span>
-    <p>A÷B = (A+A/n)÷(B+B/n)</p>
-    <div class=&quot;formula&quot;>≈ <span class=&quot;highlight&quot;>(A+A/n)÷1000</span></div>
+    <p><span class=&quot;frac&quot;><span class=&quot;num&quot;>A</span><span class=&quot;den&quot;>B</span></span> = <span class=&quot;frac&quot;><span class=&quot;num&quot;>A+A/n</span><span class=&quot;den&quot;>B+B/n</span></span></p>
+    <div class=&quot;formula&quot;>≈ <span class=&quot;highlight frac&quot;><span class=&quot;num&quot;>A+A/n</span><span class=&quot;den&quot;>1000</span></span></div>
   </div>
 
   <div class=&quot;table-wrap&quot;>
